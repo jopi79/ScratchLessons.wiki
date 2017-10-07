@@ -1,0 +1,9 @@
+# Zestaw 2
+## Wiele postaci na jednej scenie, jednoczesne uruchamianie skryptu
+## Bloczki: prędkosć, pokaż/ukryj
+1. Spadające jabłka.
+1. Pływające rybki.
+1. Tańczące dziewczynki.
+1. Zachód słońca (znikanie).
+1. Zwierzęta na farmie.
+1. Wyscig zwierzątek.
