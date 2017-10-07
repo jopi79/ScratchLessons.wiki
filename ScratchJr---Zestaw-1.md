@@ -1,4 +1,5 @@
 Zestaw 1
+Bloki: prawo, lewo, góra, dół
 1. Przesuń kotka o kilka kroków - użyj kilku bloczków -->
 1. Przesuń kotka w prawo - użyj jednego bloczku --> podając ilosć kroków.
 1. Przemiesć kotka do każdego rogu sceny.
