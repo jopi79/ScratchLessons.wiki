@@ -5,7 +5,7 @@
 1. Przemiesć kotka do każdego rogu sceny.
 1. Dodaj tło.
 1. Zmień kotka na samochód, a tło na ulicę. Napisz skrypt, w którym samochód przejedzie po ulicy.
-1. Zachód słońca.
-1. 
+1. Spadające jabłko.
+1. Tańcząca dziewczynka.
 
 
