@@ -7,5 +7,7 @@
 1. Zmień kotka na samochód, a tło na ulicę. Napisz skrypt, w którym samochód przejedzie po ulicy.
 1. Spadające jabłko.
 1. Tańcząca dziewczynka.
+1. Pływająca rybka.
+1. Skaczące piłeczki.
 
 
