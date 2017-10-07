@@ -7,3 +7,6 @@
 1. Zachód słońca (znikanie).
 1. Zwierzęta na farmie.
 1. Wyscig zwierzątek.
+1. Skaczące piłeczki.
+1. Ruch piłeczek po skosie (dwa skrypty dla jednego duszka).
+1. Zwalniający ruch piłeczki.
