@@ -9,5 +9,6 @@
 1. Pływająca rybka.
 1. Skacząca piłeczka.
 1. Turlanie piłeczki wzdłuż każdej krawędzi.
+1. Własne tło: tor dla piłeczki. Przeturlaj piłeczkę po torze.
 
 
