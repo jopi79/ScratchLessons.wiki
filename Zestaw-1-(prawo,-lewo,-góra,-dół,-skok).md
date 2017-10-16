@@ -9,6 +9,8 @@
 1. Skacząca piłeczka.
 1. Tańcząca dziewczynka.
 1. Turlanie piłeczki wzdłuż każdej krawędzi.
+1. Toczenie piłki do kosza (tło: boisko do koszykówki)
 1. Własne tło: tor dla piłeczki. Przeturlaj piłeczkę po torze.
+
 
 
