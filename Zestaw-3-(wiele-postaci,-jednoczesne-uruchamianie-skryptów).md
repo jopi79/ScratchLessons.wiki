@@ -7,3 +7,4 @@
 1. Wyscig zwierzątek.
 1. Skaczące piłeczki.
 1. Ruch piłeczek po skosie (dwa skrypty dla jednego duszka).
+1. Kozłowanie piłki (ludzik do przodu, piłka do przodu i jednocześnie skacze)
